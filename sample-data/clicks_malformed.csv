@@ -1,0 +1,10 @@
+date,campaign,clicks,cost_usd,conversions
+2026-12-01,brand_search,100,40.00,10
+2026-12-01, ,50,25.00,5
+2026-12-02,retargeting,-10,20.00,1
+2026-12-02,winter_promo,abc,30.00,2
+2026-12-03,brand_search,40,-5.00,2
+2026-12-03,retargeting,20,15.00,25
+2026-12-13,winter_promo,30,10.00,3
+2026-13-01,winter_promo,30,10.00,3
+2026-12-04,winter_promo,50,25.00,5

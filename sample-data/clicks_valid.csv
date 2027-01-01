@@ -1,0 +1,7 @@
+date,campaign,clicks,cost_usd,conversions
+2026-12-01,brand_search,120,48.00,15
+2026-12-01,retargeting,80,64.00,8
+2026-12-02,brand_search,150,52.50,18
+2026-12-02,winter_promo,200,130.00,10
+2026-12-03,retargeting,95,76.00,0
+2026-12-03,winter_promo,0,0.00,0
